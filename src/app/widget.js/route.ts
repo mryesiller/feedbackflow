@@ -44,7 +44,7 @@ export async function GET(request: NextRequest) {
       // Auto-detect theme from host page
       if (config.theme === 'auto') {
         var hostBg = getComputedStyle(document.body).backgroundColor;
-        var isLight = hostBg && hostBg !== 'rgba(0, 0, 0, 0)' && !hostBg.match(/rgb\(\s*0[, ]\s*0[, ]\s*0/);
+        var isLight = hostBg && hostBg !== 'rgba(0, 0, 0, 0)' && hostBg.indexOf('rgb(0,') === -1 && hostBg.indexOf('rgb(1') === -1 && hostBg.indexOf('rgb(2') === -1 && hostBg.indexOf('rgb(3') === -1;
         var htmlTheme = document.documentElement.getAttribute('data-theme') || document.documentElement.className;
         var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
         config.theme = (isLight || htmlTheme.includes('light') || !prefersDark) ? 'light' : 'dark';
