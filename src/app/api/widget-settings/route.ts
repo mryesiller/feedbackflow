@@ -13,7 +13,7 @@ export async function GET(request: NextRequest) {
   const supabase = await createClient()
   const { data } = await supabase
     .from('widget_settings')
-    .select('primary_color, position, language, title, show_email_field, custom_categories')
+    .select('primary_color, position, language, title, show_email_field, custom_categories, theme')
     .eq('project_id', projectId)
     .single()
 
@@ -30,6 +30,7 @@ export async function GET(request: NextRequest) {
     language: data?.language || 'en',
     title: data?.title || 'Feedback',
     show_email_field: data?.show_email_field ?? true,
+    theme: data?.theme || 'dark',
     categories: (data?.custom_categories as any[] || defaultCategories).filter((c: any) => c.enabled !== false),
   })
 }

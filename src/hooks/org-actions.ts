@@ -52,6 +52,7 @@ export async function createOrganization(formData: FormData) {
       position: 'bottom-right',
       language: 'en',
       title: 'Feedback',
+      theme: 'dark',
       show_email_field: true,
     })
 
@@ -82,6 +83,7 @@ export async function createProject(orgId: string, name: string) {
       position: 'bottom-right',
       language: 'en',
       title: 'Feedback',
+      theme: 'dark',
       show_email_field: true,
     })
   }
