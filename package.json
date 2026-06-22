@@ -1,0 +1,36 @@
+{
+  "name": "feedbackflow",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.2.1",
+    "@sentry/nextjs": "^10.x",
+    "@supabase/ssr": "latest",
+    "@supabase/supabase-js": "latest",
+    "@tailwindcss/postcss": "^4.3.1",
+    "@upstash/ratelimit": "latest",
+    "@upstash/redis": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.550.0",
+    "next": "latest",
+    "posthog-js": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "resend": "latest",
+    "tailwind-merge": "^3.6.0",
+    "tailwindcss": "^4.x"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}
